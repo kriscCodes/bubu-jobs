@@ -12277,7 +12277,7 @@
   },
   "sms_paused": "Twilio 30034: sender needs US A2P 10DLC registration",
   "source": {
-    "etag": "\"beae719f88b762387aa294cc894c337e6ef75065f80e4516a93c260cd5ce0746\"",
+    "etag": "\"6b36bda39ba5cff12fd9c77f4c3c833c6821b1a3e9792dc3d8ec75b63817c3e3\"",
     "policy": "6a85c544be4cb2e0d81b946fb4f9bf6358de419d034a885d548f0d4d5bc834d5",
     "url": "https://raw.githubusercontent.com/jobright-ai/2026-Product-Management-New-Grad/master/README.md"
   },
@@ -12288,12 +12288,12 @@
       "url": "https://findyourrolefirst.click/api/public/entry-level"
     },
     "jobright": {
-      "etag": "\"beae719f88b762387aa294cc894c337e6ef75065f80e4516a93c260cd5ce0746\"",
+      "etag": "\"6b36bda39ba5cff12fd9c77f4c3c833c6821b1a3e9792dc3d8ec75b63817c3e3\"",
       "policy": "6a85c544be4cb2e0d81b946fb4f9bf6358de419d034a885d548f0d4d5bc834d5",
       "url": "https://raw.githubusercontent.com/jobright-ai/2026-Product-Management-New-Grad/master/README.md"
     },
     "simplify": {
-      "etag": "\"25ec28a72b6c7e4794f92452a869fc50b4c2b552a683d4c90300cc62540ecc38\"",
+      "etag": "\"b81b53718e7e18a87d736b97fd44497e6dc9395ef9ddbe27e50da0644eb93062\"",
       "policy": "6a85c544be4cb2e0d81b946fb4f9bf6358de419d034a885d548f0d4d5bc834d5",
       "seeded": true,
       "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json"
