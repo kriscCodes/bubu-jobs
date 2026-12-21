@@ -5183,6 +5183,19 @@
       "title": "Associate Product Manager/Product Manager",
       "work_model": "On Site"
     },
+    "2c28e98c2a57b6bc80c3af60508a3aa3f8e0a7c1b9dd3347a9014d1f7d6fd9cc": {
+      "ats": "Unknown",
+      "canonical_apply_url": "https://www.google.com/about/careers/applications/jobs/results/117155477892014790",
+      "company": "Google",
+      "date_posted": "Dec 21",
+      "date_posted_ts": 1797843964,
+      "job_id": "2c28e98c2a57b6bc80c3af60508a3aa3f8e0a7c1b9dd3347a9014d1f7d6fd9cc",
+      "location": "Mountain View, CA, USA (+1 more)",
+      "source": "findyourrolefirst",
+      "source_url": "https://www.google.com/about/careers/applications/jobs/results/117155477892014790",
+      "title": "Product Manager I, Transportation and Logistics, Trip Intelligence",
+      "work_model": ""
+    },
     "2d7dde9a3c1d111a642e6253dfdc9e765f46ba56d5fb973b7d625e3ed08d9645": {
       "ats": "Unknown",
       "canonical_apply_url": null,
@@ -12555,7 +12568,7 @@
   },
   "sms_paused": "Twilio 30034: sender needs US A2P 10DLC registration",
   "source": {
-    "etag": "\"f93fdd5dbc1ecff14612b61a1cf39597514f3548e3cd6c65ffba375d7d32904a\"",
+    "etag": "\"ede4de10274efe486fb0f866c0e5a0efc526d023338ada96e9c1635a2bd64076\"",
     "policy": "6a85c544be4cb2e0d81b946fb4f9bf6358de419d034a885d548f0d4d5bc834d5",
     "url": "https://raw.githubusercontent.com/jobright-ai/2026-Product-Management-New-Grad/master/README.md"
   },
@@ -12566,12 +12579,12 @@
       "url": "https://findyourrolefirst.click/api/public/entry-level"
     },
     "jobright": {
-      "etag": "\"f93fdd5dbc1ecff14612b61a1cf39597514f3548e3cd6c65ffba375d7d32904a\"",
+      "etag": "\"ede4de10274efe486fb0f866c0e5a0efc526d023338ada96e9c1635a2bd64076\"",
       "policy": "6a85c544be4cb2e0d81b946fb4f9bf6358de419d034a885d548f0d4d5bc834d5",
       "url": "https://raw.githubusercontent.com/jobright-ai/2026-Product-Management-New-Grad/master/README.md"
     },
     "simplify": {
-      "etag": "\"a2dfce9c5fa3978f49c60882c04b171a8ed5be87df9dd79d63ac6ee4ce09fb50\"",
+      "etag": "\"6dbf5ad4251def43bba1e5ab0b7f54c76856fc27c12e0bd37c4c19cf3b8512e9\"",
       "policy": "6a85c544be4cb2e0d81b946fb4f9bf6358de419d034a885d548f0d4d5bc834d5",
       "seeded": true,
       "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json"
