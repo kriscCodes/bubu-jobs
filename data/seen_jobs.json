@@ -4839,6 +4839,19 @@
       "title": "Product Analyst",
       "work_model": ""
     },
+    "1aa9ba9a33f3a5bebc6457b9484218d93e16a9694fbe6db000e3164a1367aa05": {
+      "ats": "Unknown",
+      "canonical_apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&jobid=59100&partnerid=26656&siteid=5008",
+      "company": "Infinite Computer Solutions",
+      "date_posted": "Dec 29",
+      "date_posted_ts": 1798510138,
+      "job_id": "1aa9ba9a33f3a5bebc6457b9484218d93e16a9694fbe6db000e3164a1367aa05",
+      "location": "Georgia",
+      "source": "simplify",
+      "source_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&jobid=59100&partnerid=26656&siteid=5008",
+      "title": "Junior Product Manager",
+      "work_model": ""
+    },
     "1abdb00956c344d4f4d595258556c132a0aa3d2a96affbfd20321315b3472859": {
       "ats": "Unknown",
       "canonical_apply_url": null,
@@ -13213,7 +13226,7 @@
   },
   "sms_paused": "Twilio 30034: sender needs US A2P 10DLC registration",
   "source": {
-    "etag": "\"1794361d3f67386841d86d22da0d12f405ab71f4fb29c3f27066abdca4c5fad6\"",
+    "etag": "\"8dba2c8b31f7e2e4549daca63b65781cde1acdb7dcbee76992f32f26b7d19664\"",
     "policy": "6a85c544be4cb2e0d81b946fb4f9bf6358de419d034a885d548f0d4d5bc834d5",
     "url": "https://raw.githubusercontent.com/jobright-ai/2026-Product-Management-New-Grad/master/README.md"
   },
@@ -13224,12 +13237,12 @@
       "url": "https://findyourrolefirst.click/api/public/entry-level"
     },
     "jobright": {
-      "etag": "\"1794361d3f67386841d86d22da0d12f405ab71f4fb29c3f27066abdca4c5fad6\"",
+      "etag": "\"8dba2c8b31f7e2e4549daca63b65781cde1acdb7dcbee76992f32f26b7d19664\"",
       "policy": "6a85c544be4cb2e0d81b946fb4f9bf6358de419d034a885d548f0d4d5bc834d5",
       "url": "https://raw.githubusercontent.com/jobright-ai/2026-Product-Management-New-Grad/master/README.md"
     },
     "simplify": {
-      "etag": "\"186f3079039c633218f243db749adfe73d6ff30b2ad10171ac669d6c584bda54\"",
+      "etag": "\"15e22a43676c09a3785dcc02415ac85ba80d5d815d464a35009e9c714b54bfd4\"",
       "policy": "6a85c544be4cb2e0d81b946fb4f9bf6358de419d034a885d548f0d4d5bc834d5",
       "seeded": true,
       "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json"
